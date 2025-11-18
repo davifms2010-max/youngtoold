@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Young to Old - Cuidado Independente da Idade</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --grad-1: linear-gradient(135deg,#6b1e24 0%, #8a2a2f 50%, #f2c48d 100%);
+  --bg-dark:#0f0c10;
+  --card-bg: rgba(255,255,255,0.06);
+  --glass-border: rgba(255,255,255,0.12);
+  --accent:#f2c48d;
+  --muted: rgba(255,255,255,0.8);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Poppins',sans-serif;background:var(--bg-dark);color:var(--muted);-webkit-font-smoothing:antialiased;}
+.container{max-width:1200px;margin:0 auto;padding:28px;}
+.header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px;border-radius:14px;background:var(--card-bg);backdrop-filter:blur(8px);border:1px solid var(--glass-border);} 
+.logo{display:flex;align-items:center;gap:14px}
+.logo img{height:64px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+.brand{font-weight:800;font-size:20px;color:white}
+.nav a{color:rgba(255,255,255,0.85);text-decoration:none;margin-left:18px;font-weight:600}
+.hero{margin-top:28px;padding:48px;border-radius:18px;background:var(--grad-1);color:#fff;box-shadow:0 20px 40px rgba(0,0,0,0.5);position:relative;overflow:hidden}
+.hero h1{font-size:36px;margin:0 0 10px;font-weight:800;letter-spacing:1px}
+.hero p{margin:0;font-weight:400;opacity:0.95}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:28px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}.header{flex-direction:column;align-items:flex-start}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px;margin-top:20px}
+.card{padding:28px;border-radius:16px;background:linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));border:1px solid rgba(255,255,255,0.14);backdrop-filter:blur(12px);box-shadow:0 10px 30px rgba(2,6,23,0.6);transition:transform .35s,box-shadow .35s;}
+.card:hover{transform:translateY(-10px);box-shadow:0 25px 60px rgba(2,6,23,0.7)}
+.icon-wrap{width:86px;height:86px;border-radius:18px;display:flex;align-items:center;justify-content:center;margin:0 auto 18px;background:linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));border:1px solid rgba(255,255,255,0.06)}
+.icon-wrap svg{width:54px;height:54px}
+.card h3{text-align:center;margin:8px 0 12px;color:#fff;font-size:20px}
+.card p{text-align:center;line-height:1.6;color:rgba(255,255,255,0.85);font-weight:300}
+.footer{margin-top:40px;padding:18px;border-radius:12px;text-align:center;background:var(--card-bg);border:1px solid var(--glass-border)}
+.fade-up{opacity:0;transform:translateY(18px);animation:fadeUp .7s forwards}
+@keyframes fadeUp{to{opacity:1;transform:none}}
+.theme-toggle{cursor:pointer;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.06);color:#fff;font-weight:600}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <header class="header fade-up" style="animation-delay:.1s">
+    <div class="logo">
+      <img src="logo.png" alt="logo">
+      <div>
+        <div class="brand">Young to Old</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.7);margin-top:4px">Cuidado independente da idade</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="#sobre">Sobre</a>
+      <a href="#local">Local</a>
+      <a href="#info">Informações</a>
+      <a href="#vendas">Loja</a>
+      <a href="#contato">Contato</a>
+      <button class="theme-toggle" id="toggle">Dark</button>
+    </nav>
+  </header>
+
+  <section class="hero fade-up" id="sobre" style="animation-delay:.2s">
+    <h1>Impacto social, carinho e sustentabilidade</h1>
+    <p>Levar criatividade, acolhimento e alegria para idosos com brinquedos feitos de materiais recicláveis e oficinas afetivas em João Pessoa - PB.</p>
+  </section>
+
+  <div class="grid">
+    <div class="fade-up" style="animation-delay:.25s" id="local">
+      <h2 style="color:#fff;margin-top:22px">Nosso local</h2>
+      <p style="color:rgba(255,255,255,0.85)">Estamos localizados em João Pessoa, na Rua Ambrósio Rodrigues de Souza.</p>
+      <img src="predio.png" alt="Predio" style="width:100%;border-radius:12px;margin-top:12px;box-shadow:0 20px 40px rgba(0,0,0,0.6)">
+    </div>
+
+    <div class="fade-up" style="animation-delay:.3s">
+      <h2 style="color:#fff;margin-top:22px">Equipe</h2>
+      <div style="margin-top:12px;color:rgba(255,255,255,0.85);line-height:1.6">
+        <strong>Diretora geral:</strong> Maria Paula<br>
+        <strong>Assessora de projeto:</strong> Riana<br>
+        <strong>Gestora de sustentabilidade:</strong> Anne Sophia<br>
+        <strong>Designer ecológica:</strong> Isabela<br>
+        <strong>Coordenadora de marketing verde:</strong> Isabela<br>
+        <strong>Analista financeiro:</strong> Davi
+      </div>
+    </div>
+  </div>
+
+  <section id="info" class="fade-up" style="animation-delay:.35s">
+    <h2 style="color:#fff;margin-top:28px">Informações completas</h2>
+
+    <div class="cards" style="margin-top:18px">
+      <!-- Sobre Nós -->
+      <div class="card">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 64 64"><path d="M32 12c4.418 0 8 3.582 8 8 0 8-8 12-8 12s-8-4-8-12c0-4.418 3.582-8 8-8z" fill="#ffd7b6"/><path d="M12 40c0 0 6-8 20-8s20 8 20 8v8H12v-8z" fill="#f2c48d"/></svg>
+        </div>
+        <h3>Sobre Nós</h3>
+        <p>A Young to Old é uma empresa voltada para impacto social e sustentabilidade através de brinquedos recicláveis.</p>
+      </div>
+
+      <!-- Mercado Alvo -->
+      <div class="card">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="14" stroke="#ffd7b6" stroke-width="4" fill="none"/><circle cx="32" cy="32" r="6" fill="#f2c48d"/></svg>
+        </div>
+        <h3>Mercado Alvo</h3>
+        <p>Idosos de lares, cuidadores e público interessado em bem-estar e inclusão social.</p>
+      </div>
+
+      <!-- Sustentabilidade -->
+      <div class="card">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 64 64"><path d="M10 42c10-18 30-24 44-18-8 12-24 28-34 26-2-6-6-8-10-8z" fill="#f2c48d"/></svg>
+        </div>
+        <h3>Sustentabilidade</h3>
+        <p>Brinquedos feitos de materiais reutilizados, reduzindo resíduos e incentivando consciência ambiental.</p>
+      </div>
+
+      <!-- Inovação -->
+      <div class="card">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 64 64"><rect x="8" y="12" width="48" height="36" rx="4" fill="#ffd7b6"/><circle cx="48" cy="26" r="3" fill="#f2c48d"/></svg>
+        </div>
+        <h3>Inovação Tecnológica</h3>
+        <p>Uso de plataformas digitais, ferramentas de agendamento e redes sociais.</p>
+      </div>
+
+      <!-- Parcerias -->
+      <div class="card">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 64 64"><path d="M8 44c8-12 20-18 28-18s20 6 28 18v6H8v-6z" fill="#f2c48d"/></svg>
+        </div>
+        <h3>Parcerias</h3>
+        <p>Trabalhamos com escolas, ONGs e instituições de acolhimento.</p>
+      </div>
+
+      <!-- Responsabilidade Social -->
+      <div class="card">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 64 64"><circle cx="20" cy="22" r="6" fill="#ffd7b6"/><circle cx="42" cy="22" r="6" fill="#ffd7b6"/><path d="M8 46c6-8 18-10 24-10s18 2 24 10v6H8v-6z" fill="#f2c48d"/></svg>
+        </div>
+        <h3>Responsabilidade Social</h3>
+        <p>Atividades de acolhimento, oficinas, rodas de conversa e inclusão.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="vendas" class="fade-up" style="margin-top:40px">
+    <h2 style="color:#fff;margin-bottom:18px">Loja de Brinquedos Sustentáveis</h2>
+
+    <div style="display:flex;flex-wrap:wrap;gap:22px">
+
+      <!-- Torre -->
+      <div style="flex:1;min-width:260px;background:rgba(255,255,255,0.06);padding:20px;border-radius:16px;border:1px solid rgba(255,255,255,0.14);backdrop-filter:blur(14px)">
+        <img src="tower.png" style="width:100%;border-radius:12px;margin-bottom:12px">
+        <h3 style="color:#fff;margin:0 0 6px">Torre de Argolas</h3>
+        <p style="color:var(--accent);font-size:20px;font-weight:700;margin:0">R$ 75,00</p>
+      </div>
+
+      <!-- Bloco -->
+      <div style="flex:1;min-width:260px;background:rgba(255,255,255,0.06);padding:20px;border-radius:16px;border:1px solid rgba(255,255,255,0.14);backdrop-filter:blur(14px)">
+        <img src="block.png" style="width:100%;border-radius:12px;margin-bottom:12px">
+        <h3 style="color:#fff;margin:0 0 6px">Bloco de Formas</h3>
+        <p style="color:var(--accent);font-size:20px;font-weight:700;margin:0">R$ 75,00</p>
+      </div>
+
+      <!-- Kit -->
+      <div style="flex:1;min-width:260px;background:rgba(255,255,255,0.06);padding:20px;border-radius:16px;border:1px solid rgba(255,255,255,0.14);backdrop-filter:blur(14px)">
+        <img src="kit.png" style="width:100%;border-radius:12px;margin-bottom:12px">
+        <h3 style="color:#fff;margin:0 0 6px">Kit Torre + Bloco</h3>
+        <p style="color:var(--accent);font-size:20px;font-weight:700;margin:0">R$ 150,00</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer fade-up" id="contato" style="animation-delay:.4s">
+    <div style="font-weight:600">Young to Old © 2025</div>
+    <div style="margin-top:6px">Contato: 
+      <a href="mailto:youngtoold@gmail.com" style="color:var(--accent);text-decoration:none">
+        youngtoold@gmail.com
+      </a> — (55) 83 95343-6708
+    </div>
+  </footer>
+
+</div>
+
+<script>
+document.querySelectorAll('.fade-up').forEach((el,i)=>{el.style.animationDelay = (i*0.08+0.1)+'s';el.style.animation='fadeUp .7s forwards';});
+const btn = document.getElementById('toggle');
+btn.addEventListener('click',()=>{
+  const body = document.body;
+  if(body.style.backgroundColor === 'white'){
+    body.style.backgroundColor='var(--bg-dark)';
+    btn.textContent='Dark';
+  } else {
+    body.style.backgroundColor='white';
+    btn.textContent='Light';
+  }
+});
+</script>
+
+</body>
+</html>
